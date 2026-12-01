@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="350pt" height="113pt" viewBox="0 0 350 113" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">词语版本与作者评价的组间均值</title>
+<desc id="plot-desc">作者智力平均评分采用 1 至 7 分尺度。原文组 4.26 分，简化版组 4.80 分。</desc>
+<rect width="350" height="113" fill="#F5F7F6"/>
+<g font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif">
+<line x1="66.00" y1="22.00" x2="335.00" y2="22.00" stroke="#D3DAD9" stroke-width="0.55"/>
+<text x="56.00" y="25.50" text-anchor="end" fill="#2C3435" font-size="10.5">原文</text>
+<circle cx="212.16" cy="22" r="3.45" fill="#454D51"/>
+<text x="222.16" y="25.50" text-anchor="start" fill="#454D51" font-size="11" font-weight="700">4.26</text>
+<line x1="66.00" y1="48.00" x2="335.00" y2="48.00" stroke="#D3DAD9" stroke-width="0.55"/>
+<text x="56.00" y="51.50" text-anchor="end" fill="#2C3435" font-size="10.5">简化版</text>
+<circle cx="236.37" cy="48" r="3.45" fill="#1A6468"/>
+<text x="246.37" y="51.50" text-anchor="start" fill="#1A6468" font-size="11" font-weight="700">4.80</text>
+<line x1="66.00" y1="72.00" x2="335.00" y2="72.00" stroke="#606B6B" stroke-width="0.72"/>
+<line x1="66.00" y1="72.00" x2="66.00" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="66.00" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">1</text>
+<line x1="110.83" y1="72.00" x2="110.83" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="110.83" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">2</text>
+<line x1="155.67" y1="72.00" x2="155.67" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="155.67" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">3</text>
+<line x1="200.50" y1="72.00" x2="200.50" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="200.50" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">4</text>
+<line x1="245.33" y1="72.00" x2="245.33" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="245.33" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">5</text>
+<line x1="290.17" y1="72.00" x2="290.17" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="290.17" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">6</text>
+<line x1="335.00" y1="72.00" x2="335.00" y2="76.00" stroke="#606B6B" stroke-width="0.7"/>
+<text x="335.00" y="89.00" text-anchor="middle" fill="#2C3435" font-size="9.5">7</text>
+<text x="200.50" y="105.00" text-anchor="middle" fill="#2C3435" font-size="10">作者智力平均评分（分）</text>
+</g>
+</svg>

@@ -11,9 +11,9 @@ and evidence develop. When Paper OS is invoked proactively during other work, it
 `yxj-practice` to understand the user's purpose and choose appropriate analysis,
 examples, drafting or execution.
 
-The main writing reference is [《学术论文写作》](skills/yxj-paper-os/references/学术论文写作.pdf).
-The [book guide](skills/yxj-paper-os/references/book-guide.md) points to relevant entries;
-the book's [seven-task table on p. 56](skills/yxj-paper-os/references/学术论文写作.pdf#page=56)
+The [book guide](skills/yxj-paper-os/references/book-guide.md) directs agents to the
+chapter Markdown. Use the [PDF](skills/yxj-paper-os/references/学术论文写作.pdf) to
+check the printed layout. The book's [seven-task table](skills/yxj-paper-os/references/book/part2.md#task-table)
 lists seven writing tasks and the minimum entries for each. In step 4, the writer builds
 the manuscript and displays from the design and research materials, presenting supported
 findings and comparisons to readers. Step 5 begins with an independent reading and checks
@@ -30,7 +30,7 @@ provide detailed methods and cases.
 The skill preserves four manuscript prohibitions across titles, abstracts, text,
 appendices and displays: defensive or formulaic expression, work logs in place of
 scientific argument, internal labels or unsupported names, and redundant material
-without a role. For the full expression rules, see [禁则 8.1 on p. 53](skills/yxj-paper-os/references/学术论文写作.pdf#page=53).
+without a role. For the full expression rules, see [禁则 8.1](skills/yxj-paper-os/references/book/part1-08.md#禁则-8.1).
 Scientific conditions, meaningful limitations, negative results, established terminology
 and purposeful repetition retain their roles; see [authorial style](skills/yxj-paper-os/references/authorial-style.md).
 
