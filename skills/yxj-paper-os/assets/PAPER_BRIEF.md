@@ -1,24 +1,37 @@
-# Paper Brief
+# 论文简报
 
-Optional prompts for adopted author choices. Use the project's existing format and
-link its manuscript or design; record only what helps the present work.
+<a id="paper-brief"></a>
 
-## Writing and delivery requirements
+这些问题可供构思或接手稿件时选用。把需要的回答写进项目已有的简报或设计即可，不必另设表格，也不必每次填完七问。具体写作过程见[本书指南](../references/book-guide.md)。
 
-Who are the readers, what is the article type and intended delivery, and which venue,
-language or scope choices apply?
+## 读者与写作约定
 
-## Scientific idea
+<a id="writing-and-delivery-requirements"></a>
 
-What question, object or relationship carries the article's main supported understanding?
+谁会阅读这篇文章？他们需要理解、核查或决定什么？作者已经确定的稿型、期刊、语言和写作要求有哪些？
 
-## Contribution and development
+## 研究构思
 
-What does the work establish or explain, how do its contributions relate, and what main
-organization and evidence develop them?
+<a id="scientific-idea"></a>
 
-## Realization and next writing decision
+- **What（问题）**：论文研究什么对象和关系，希望在什么条件下回答什么问题？
+- **Why（重要性）**：回答这个问题会改变什么认识或选择？
+- **Why Now（时机）**：当前有什么需求、材料或条件使这个问题值得研究？若没有可靠的新变化，就说明问题的持久价值。
+- **Where Hard（困难）**：最接近的已有工作做到哪里？哪些具体困难或判断仍未解决？
 
-Link the existing manuscript and whole-paper design. Record any adopted author choices
-or quantitative requirements relevant to this task; use the project's own status entry
-for current implementation and review.
+## 方法、所得与贡献
+
+<a id="contribution-and-development"></a>
+
+- **What Method（方法）**：研究怎样取得、构造或分析材料？
+- **What Result（结果）**：研究在什么条件下实际观察、推导或比较出什么？依据在哪里？尚未取得的结果留待后续研究。
+- **What Contribution（贡献）**：所得相对最接近的工作新增了什么，对读者有什么意义？
+
+有多项所得时，说明它们是并列、共享基础，还是有真实的推导或使用依赖，并给出主要判断的证据位置。
+
+## 项目线索
+
+<a id="realization-and-next-writing-decision"></a>
+<a id="project-pointers"></a>
+
+指向工作稿、写前设计和项目当前的状态入口。区分作者已经采纳的决定与仍待核实的材料、比较或证明。已有记录可以直接链接，不必重复填写。

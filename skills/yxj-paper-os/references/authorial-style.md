@@ -5,13 +5,9 @@ substantive prose revision. [Conceptual framing](conceptual-framing.md) chooses 
 paper's intellectual form; this reference realizes it in the manuscript. Select the
 sections that resolve the current expression decision.
 
-For substantive English drafting or revision, use a published original suited to the
-current task through the [English prose cases](english-prose-cases.md) or
-[paragraph and closure cases](paragraph-rhythm-closure.md). Read the complete selected
-original unit through its exact locator and the context needed to understand its job.
-Reuse suitable prior reading; follow the author's explicit per-sentence or per-paragraph
-requirements at that granularity. Mechanical corrections need no new lookup. Chinese
-writing and purely quantitative analysis do not trigger this English exemplar work.
+For substantive English drafting or revision, use [venue calibration](venue-calibration.md#compare-like-with-like)
+to choose and read published originals. The [English prose cases](english-prose-cases.md)
+and [paragraph and closure cases](paragraph-rhythm-closure.md) provide locators.
 
 ## Understanding authorial expression
 
@@ -181,6 +177,13 @@ empty self-protection, recurring claims followed by retreat, and generic non-imp
 warnings. Rebuild the passage around the scientific object and what has been established.
 Moving the warning or exchanging “needs” for “depends on” leaves that defect intact.
 
+Omit all purely rhetorical paper-wide disclaimers and all purely rhetorical
+concessions that weaken a supported judgment. When new evidence supports a narrower
+claim, revise the claim itself. State the relevant assumptions, error bounds,
+counterexamples, negative findings and evidence-based uncertainty where they affect
+the argument. Their scientific role determines their place, regardless of sentence
+count or choice of connective.
+
 | Content carried by the warning | Scientific realization and place |
 |---|---|
 | The domain or scope of an object | Define its set, index range, parameter domain or mapping; use that object consistently thereafter. |
@@ -193,6 +196,8 @@ Moving the warning or exchanging “needs” for “depends on” leaves that de
 | Solver choices, stopping rules or implementation scope | Explain those needed to interpret or check the result where they serve the argument, method or appendix; keep remaining settings in reproducibility materials when needed. |
 | An unresolved scientific question | Develop the concrete unknown and its consequence in the relevant discussion, bringing related open questions together. |
 | A reminder with no scientific content | Delete it; let the passage end with the relation or judgment it establishes. |
+
+**全篇让步与实质条件示例（自拟）。** 摘要说“实际工况仍可能有所不同”，讨论又说“本文结果仍应谨慎解读”。两句纯属自保，均删除。共同设定交代恒定坡度，定理写明稳定保证所需的采样间隔上界。若原称“全部所测负载下误差均降低”，新比较显示低负载下的差异小于测量分辨率，就将原判断改为“高负载下误差降低，低负载下能否降低误差尚无法判定”。
 
 **沿用既定设定的改写示例（自拟）。** 同一论述上下文已定义 \(N\) 和共同假设 \(A\)，内部记录 `frozen candidate R17` 对应调整后的方案，正文可直接发展调整前后的概率—代价比较：
 

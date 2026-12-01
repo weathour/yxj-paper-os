@@ -7,10 +7,12 @@ owns figure representation, composition, aesthetics, editable production and ren
 verification. Use the settled content and evidence in the current task; return to the
 argument when production exposes a material problem in them.
 
-Connect the display to the [whole-paper organization](question-material-structure.md#whole-paper-architecture)
-as the account takes shape; use this reference to design, integrate and read it with
-the actual manuscript. Place its intended judgment, content and location in the existing
-design, then read the figure, table or equation with its caption and neighboring text.
+Connect each display to its judgment and location in the [paper](question-material-structure.md#whole-paper-architecture).
+For a local figure or table, read a complete same-journal, same-genre original serving
+that function, with its caption and neighboring text. For a main-figure set or major
+revision, map the function of each main group to the original figure or table it draws
+on. Record the source version, locator and choice in the existing design, following
+[venue calibration](venue-calibration.md#build-the-smallest-useful-cohort).
 
 The [article cases](explanation-evidence-display.md#e5-让正文教读者怎样从图中作出判断)
 show how a passage establishes a comparison, directs attention within the figure and
@@ -113,19 +115,11 @@ the argument. Their native manuscript implementation does not require figure pro
 
 ## Coordinate production and manuscript completion
 
-Give figure production the selected scientific content, source data, intended
-relationships, manuscript role and format. Resolve a production issue that changes
-the comparison or claim in the argument as well as the figure.
-
-Integrate the figure with its caption, labels, subreferences, prose and float placement.
-Use the delivery's agreed inspection scope; when page presentation is included, inspect
-the rebuilt manuscript page for size, legibility and relationship to neighboring passages.
-
-A missing comparison or unclear scientific relation returns to content design; a visual
-encoding or composition problem returns to figure production; a disconnected caption,
-reference or explanation is repaired in the manuscript. Acceptance concerns what the
-integrated display lets the reader see and judge. Revisit the affected display and text
-together after a change.
+Give figure production the evidence, intended comparison, exemplar, manuscript role
+and target size. Use the editable source and render it returns to inspect the figure
+at publication size with its caption, panel references and adjacent prose. A reader
+should be able to make the intended comparison on that page. Correct visual encoding
+in the figure, and a missing scientific explanation in the manuscript.
 
 Under a page budget, protect the reasoning needed to understand and judge the answer.
 Consider removing or combining displays without distinct jobs, and coordinate layout

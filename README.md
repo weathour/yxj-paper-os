@@ -11,6 +11,15 @@ and evidence develop. When Paper OS is invoked proactively during other work, it
 `yxj-practice` to understand the user's purpose and choose appropriate analysis,
 examples, drafting or execution.
 
+The main writing reference is [《学术论文写作》](skills/yxj-paper-os/references/学术论文写作.pdf).
+The [book guide](skills/yxj-paper-os/references/book-guide.md) points to relevant entries;
+the book's [seven-task table on p. 56](skills/yxj-paper-os/references/学术论文写作.pdf#page=56)
+lists seven writing tasks and the minimum entries for each. In step 4, the writer builds
+the manuscript and displays from the design and research materials, presenting supported
+findings and comparisons to readers. Step 5 begins with an independent reading and checks
+the draft against the design and evidence for gaps, unsupported claims and overstatement.
+Choose the steps that fit the current task.
+
 Whole-paper design selects an organizing principle, develops parent and child units,
 coordinates parallel branches and cross-section relations, and plans where evidence,
 displays and synthesis belong. Section scale and detail follow the article's task;
@@ -21,7 +30,7 @@ provide detailed methods and cases.
 The skill preserves four manuscript prohibitions across titles, abstracts, text,
 appendices and displays: defensive or formulaic expression, work logs in place of
 scientific argument, internal labels or unsupported names, and redundant material
-without a role. It explicitly prohibits the “not X, but Y” formula and its variants.
+without a role. For the full expression rules, see [禁则 8.1 on p. 53](skills/yxj-paper-os/references/学术论文写作.pdf#page=53).
 Scientific conditions, meaningful limitations, negative results, established terminology
 and purposeful repetition retain their roles; see [authorial style](skills/yxj-paper-os/references/authorial-style.md).
 
@@ -50,14 +59,16 @@ the plugin does not create a separate workflow-state system.
 ## Host resources
 
 This package contains the `yxj-paper-os` skill, its references, the optional brief and
-its supplemental language term list. It does not bundle companion skills, a literature
-library, a statistics CLI or manuscript build tools.
+its supplemental language term list. The bundled
+[`check_notes.py`](skills/yxj-paper-os/scripts/check_notes.py) checks the format of
+`% 控稿 ` comments in TeX working manuscripts. The package does not bundle companion
+skills, a literature library, a statistics CLI or manuscript build tools.
 
 For proactive Paper OS use, the host must also provide `yxj-practice` and make the
 relative `../yxj-practice/SKILL.md` link from Paper OS resolve. Depending on the task,
 other referenced skills include `yxj-chinese-expression`, `thesis-figure-skill`,
-`paper-topic-incubation`, `yxj-backend` and `paper-deep-research`; the host supplies
-these alongside Paper OS when they are needed.
+`paper-topic-incubation`, `yxj-backend`, `paper-deep-research` and
+`engineering-model-reasoning`; the host supplies these alongside Paper OS when needed.
 
 Some example routes and source analyses point to the author's local `yxj-wiki` library
 through absolute or workstation-relative paths. The optional language-statistics CLI

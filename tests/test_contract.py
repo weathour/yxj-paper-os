@@ -11,7 +11,7 @@ REPO = Path(__file__).resolve().parents[1]
 ROOT = REPO / "skills/yxj-paper-os"
 HOST_SKILLS = {
     "paper-topic-incubation", "paper-deep-research", "yxj-practice",
-    "yxj-backend", "yxj-chinese-expression", "thesis-figure-skill",
+    "yxj-backend", "yxj-chinese-expression", "thesis-figure-skill", "engineering-model-reasoning",
 }
 
 
@@ -65,7 +65,9 @@ class PackageTest(unittest.TestCase):
                         continue
                     self.assertTrue(resolved.is_relative_to(ROOT))
                     self.assertTrue(resolved.is_file())
-                    if fragment:
+                    if fragment and resolved.suffix == ".pdf":
+                        self.assertRegex(fragment, r"^page=[1-9][0-9]*$")
+                    elif fragment:
                         headings = re.findall(r"^#+ (.+)$", resolved.read_text(), re.M)
                         slugs = {re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-")
                                  for heading in headings}

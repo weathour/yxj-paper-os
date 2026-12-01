@@ -1,41 +1,60 @@
 ---
 name: yxj-paper-os
-description: Design, write and revise academic papers through scientific positioning, whole-paper architecture, drafting, substantive revision and submission preparation. Use for whole-paper work, conceptual framing, displays, passage revision and language comparison.
+description: 将已有研究组织成可发表的科学回答，处理中文或英文论文的立意、起草、图文编排、审读、模拟审稿、真实返修与投稿准备。
 ---
 
 # YXJ Paper OS
 
-把已有研究发展成读者能够理解、评价和使用的科学认识。确定文章的问题、对象、解释视角与学术增量，让材料、推导、图表、应用和表达共同发展有支持的回答。
+帮助作者和共同执笔的 agent 把已有研究写成读者能够理解、评价和使用的论文。协作边界遵循 [yxj-practice](../yxj-practice/SKILL.md)。从当前任务进入，推进到作者授权的交付，不因完整流程尚未运行而搁置明确的局部工作。
 
-在推进其他工作中主动唤起 Paper OS 时，结合 [yxj-practice](../yxj-practice/SKILL.md)理解当下意图、研究阶段和实际问题，选择相称的分析、具体示例、试写、建议或执行；持续吸收用户纠正，并按当前诉求确定工作范围。明确调用时同样从用户的目的和已有工作进入。
+[《学术论文写作》合订 PDF](references/学术论文写作.pdf)是本技能的写作依据，[书稿使用指南](references/book-guide.md)按编章、条目和任务提供查找入口。技能内 PDF 与本指南须保持同版。专题参考按需取用。研究事实以稿件所据的原始记录、数据、推导和已发表原件为准。
 
-## 核心写作要求
+## 从手头任务进入
 
-题名、摘要、正文、附录和图表共同呈现研究对象、具体问题、已有认识及本文新增的回答。主要贡献、关键结果及相关章节和显示应直接表达有依据的具体判断；定义、背景、推导和例子承担各自必要的准备或支持职责。按科学所得、读者需要和证据义务决定主次与篇幅，让困难连接取得解释空间。
+先定位项目当前稿件、相关研究材料和作者已作的决定。阶段未定时，读项目指定的状态入口，从现稿和证据中找最值得先解决的问题。任务完成或现稿已经足够时可以收口。读出原稿真正保住了什么、读者要据此理解或决定什么，再确定这次需要补写、调整还是保留。缺少材料时查原件。仍需实验、分析或证明的，写明缺口，已有且有依据的部分可以继续。
 
-- **禁止防御性和套式表达。** 删除预设审稿质疑与辩解、无内容的自我保护，禁止主张后退缩或反复补充同一限定。条件、误差、负面结果和开放问题进入其[实际论证位置](references/authorial-style.md#conditions-in-the-argument)。禁止“not X, but Y”“不是 X，而是 Y”及其变体；真实区别用[直接的对象比较](references/authorial-style.md#direct-comparisons)表达。
-- **禁止以工作记录代替科学论述。** 不得用研究历程、内部核验或逐项报数代替科学判断；围绕对象、关系和结果组织证据，保留支撑结论所需的构造、推导与方法。具体见[作者判断与论证职责](references/authorial-style.md#make-the-first-reading-yield-understanding)。
-- **禁止内部标签和无依据命名。** 不得将 `candidate`、`frozen`、运行编号等内部标签，以及编辑指令或验收语言写入论文；无科学依据、未定义的自造叫法不得充作论文术语。新对象或概念须给出清晰定义及其与相关已有概念的关系；已有学科术语按[专业含义](references/authorial-style.md#disciplinary-terminology-and-semantic-precision)使用。
-- **禁止冗余和无职责材料。** 删除赘述和无实际作用的重复；将[补丁式追加融入其负责的论证](references/authorial-style.md#material-selection-and-revision)。有支持作用但篇幅不当的次要内容按作用压缩或调整位置。无助于理解、支持或核查本文的正文和附录材料须删除，正文删去的内容不自动移入附录。图旁注有识图职责的整合进图示或必要图注，无职责的删除。
+按[第二编开篇的最小条文调用表](references/学术论文写作.pdf#page=56)选择当前任务行。七类是立意设计、引言与相关工作、数学理论、实验结果、摘要双语、遮注审读和返修回信。只读取与当前任务有关的条目。
 
-## 写作与成稿
+- 立意或蓝图先面向首要读者，用第一编[定式 1.1 的七问](references/book-guide.md#book-entry)连接问题、重要性、时机、困难、方法、结果和贡献，并按[定式 1.2](references/book-guide.md#book-entry)写出有来源的预期、裂隙和支点。长期重要的问题可以说明持续价值，无须虚构近期变化。对照最接近的工作，选出有证据的回答，说明哪些贡献并列、共享基础或确有依赖。一般理论可以凭新的关系或保证立论，应用增量则说明实际对象、约束或条件怎样改变判断。综述形成[跨文献的综合判断](references/question-material-structure.md#survey-abstract)。作者只要蓝图时，交付选择、理由与可接手的设计。
+- 修改单段、图表或双语时，先找原有的判断、依据、长处及其在邻文中的作用。背景已足以辨认对象时，先写有依据的主要判断，如是否达标、何时转向或在哪些负载下有优势，再交代必要的比较与条件。比较按第一编[判准 2.2](references/book-guide.md#book-entry)核对，主句和力度分别查[判准 7.4](references/book-guide.md#book-entry)与[判准 8.4](references/学术论文写作.pdf#page=52)。实质改写交付前，用第二编[操作 5.1](references/book-guide.md#book-entry)遮注读回，核对原稿已有且有依据的优势、代价与读者判断，缺少时写回相应位置。有争议时回看书中的理由或研究原件。
+- 图表可以承载完整数据，正文点明读者需要的比较。图注交代识图所需的对象、符号、单位和条件，有误差线时说明其含义。按实际刊载尺寸读回图文。跨语言选术语时先查同学科、同用途的原件，再依第一编[判准 6.2](references/book-guide.md#book-entry)和第二编[操作 4.3](references/book-guide.md#book-entry)核对对象、条件、范围、方向和证据地位。只校错直接修改并读通相关文字。[局部实改](references/question-material-structure.md#bounded-revision)只联动实际受影响的上下文。
+- 初稿、章节或整稿重构用研究材料、已有决定和写前设计安排论证、比较和图表。第二编[步骤 4](references/book-guide.md#book-entry)建构可独立阅读的正文，[步骤 5](references/book-guide.md#book-entry)审计证据和表达。审读保留证据支持且范围清楚的主句力度和位置。段落围绕具体问题推进，让相邻句的对象与关系接得上。需要并列时保留共同尺度和各项新增信息。摘要、贡献段、正文与结论各完成自己的阅读任务，并保持科学判断相符。
+- 审读或模拟审稿按指定版本独立阅读，复述问题、贡献与依据，定位值得保留的所得和会改变结论或理解的缺口。依第二编[步骤 5](references/book-guide.md#book-entry)遮注读回，并核对量词、比较、证据、仿真与实测及中英文表达。按第一编[定义 5.17](references/book-guide.md#book-entry)交代具体局限，决定成立或比较方向的条件留在相应判断处。模拟审稿只看该审稿人能够取得的稿件、图表和附件。意见写明位置、依据、影响和可处理方向。模拟意见标明身份，按请求交意见或修改。
+- 数学理论先查第一编[判准 4.1](references/book-guide.md#book-entry)、[定式 4.2](references/book-guide.md#book-entry)和第二编[操作 2.2](references/book-guide.md#book-entry)。核对假设、量词、证明依赖与反例适用范围，保留证明已经支持的保证。
+- 初投准备从选定的工作稿和本轮期刊要求进入。修回从审稿人所见版本和真实意见进入，按第二编[操作 6.3](references/book-guide.md#book-entry)分类，并用[定式 6.1](references/book-guide.md#book-entry)组织回复。逐条核对原话、旧稿位置、现稿处理、依据与回复。共用一处修改的意见仍分别回答。不改时说明理由，不虚构高亮。回函、位置和标记稿对照同一实际修订版。初投和修回冻结时均保留带注母本，从提交副本物理移除工作注释和私有标记，核对清洁源包及编译依赖，再生成并读回成品。不得误删有 TeX 语义的 `%`。冻结后交作者决定是否提交。
 
-以下动作可以按当前工作进入，也可随试写和新认识往返。沿用项目已有的稿件、作者选择和要求；研究基础尚待建立时接续 [paper-topic-incubation](../paper-topic-incubation/SKILL.md)。
+<a id="写作与成稿"></a>
+## 从设计到可独立阅读的正文
 
-**定位。** 了解读者、稿型、研究阶段、目标期刊、语言与篇幅，以及用户希望讨论、修改或交付的范围。确定已有工作的对象、表示、问题和回答，辨明相对相关研究的增量、贡献之间的关系以及现有证据。区分缺研究结果、缺推理连接和缺写作解释；围绕当前问题选用[概念构思](references/conceptual-framing.md)与[问题、贡献和全文组织](references/question-material-structure.md)。需要来源时按具体问题使用 [yxj-backend](../yxj-backend/SKILL.md) 或项目的 [paper-deep-research](../paper-deep-research/SKILL.md)。
+在 TeX 工作母本的相关正文附近，用独占行 `% 控稿 ` 加自然语言写出本处已经选定的判断、必要条件和可查依据，仅写“比较一下”不足以交接。有待核之处按实际状态标明。已有结构编号和定位锚点可以沿用。其他载体按项目约定保留同样的工作信息。[结构与注释](references/structural-annotations.md#稿件结构可视化与临时批注)给出具体例子。需要交接引言、相关工作或核心结果段的设计时，按第二编[规范 3.1](references/book-guide.md#book-entry)交代预期或阻力、读者动线、主张力度和反驳预案。
 
-**构思全文。** 从有支持的回答出发，选择适合读者和材料的主导组织；让主要单元、各自判断和材料分组相互校准。考虑父子任务、分类与并列、跨章对应、必要综合、科学依赖及阅读次序，协调章节尺度、图文、篇幅和正文／附录分工。用项目已有设计或带少量说明的提纲保留实际选择；定义和准备单元不必伪造独立新结论。详见[全文组织](references/question-material-structure.md#whole-paper-architecture)和[完整组织案例](references/composition-examples.md)。
+新写或变更 TeX 控稿注释时，在本技能根目录运行 `python3 scripts/check_notes.py /path/to/work.tex`，用[控稿注释检查脚本](scripts/check_notes.py)检查注释写法。纯校错或旧稿无须批量巡检。
 
-**展开稿件。** 必要时试写能够检验关键连接的完整单元或相邻单元，再形成连续正文及需要的附录，让判断、推导、图表和证据共同推进理解。方法、结果和应用按实际关系相接；新的认识或证据可以回改构思。英文实质拟写与修订按表达任务从[发表句段](references/english-prose-cases.md)核读合适的完整原文及必要邻文，已有适用阅读可复用；作者要求逐段或逐重要句取法时按其粒度执行。中文句段按需使用 [yxj-chinese-expression](../yxj-chinese-expression/SKILL.md)，具体绘图接续 [thesis-figure-skill](../thesis-figure-skill/SKILL.md)。
+共同执笔时，把作者已定的中心、支持所选判断的证据和适用的书中条目交给执笔者。为核对而提供全表、方法或协议时，说明细节可以留在表格或方法部分。主笔为核查列出的数字不能自行升级为作者要求。交接前只读注释及其所指材料，检查接手者能否认出判断、条件与依据。未说明的部分补清或留待核。
 
-**读回、改写与成稿。** 从实际稿件连续读并按需选择性阅读题名、摘要、贡献、主要图表和结尾，审视整体回答、各部分作用及份量；合并重复、收紧旁支，展开决定理解和科学判断的困难连接。调整结构后再处理句段、术语、图注和语言版本。需要投稿准备时，根据目标期刊当时的官方要求准备源稿、PDF、图源及所需材料，核对公式、图表、引用和实际构建呈现；落实影响科学内容或必需材料的作者决定，交付可使用且可继续编辑的版本。
+已有表格时，先从小节问题写出有依据且读者需要的判断，再从表中选取支持判断、决定范围或改变取舍的证据。保留会改变判断的证据与条件，其他对照依用途留在原位，见[同表服务不同读者](references/book-guide.md#result-from-table)。初稿或改稿写成后，遮住注释及交接说明，从净段说出读者能作什么判断。正文读不到写前选定且有依据的所得，就写回相应位置。试删一组次要读数、协议细节或可互算表示，不影响判断、范围与代价就实际删去，让细节留在表或方法中。保留必要的比较、单位、分母及来源，完整列值按本稿任务决定。发现问题回材料、设计或成文处修正，局部修改读通受影响的邻文。
 
-量化分析按写作问题、用户要求或项目已有约定选用：[语言比较](references/academic-language-comparison.md)、[语义统计](references/semantic-language-method.md)和[期刊校准](references/venue-calibration.md)保留方法与程序。沿用已采用的指标与门槛，实际期刊的篇幅等要求照常落实；统计发现回到原文解释，词频不能替代禁令的语境审读。
+整稿[读回](references/paragraph-rhythm-closure.md#p0-阅读里程碑把章节推进落实为理解所得)时，连续读全文，再扫读题名、摘要、标题、贡献句、主图和结论，并从主要主张追到前提、推理与证据。遮住注释，从实稿抽取同级判断的原句和依据，横向合成上层判断，逐层还原章节、贡献与摘要，核对下层支持、条件和范围。摘要、标题与正文的职责可以不同，具体措辞不必复制。
 
-## 按问题取用
+<a id="核心写作要求"></a>
+## 作选择时看什么
 
-- 问题、贡献、全文层级和选材：[全文组织](references/question-material-structure.md)；不同对象和表示：[概念构思](references/conceptual-framing.md)。
-- 连续解释与结尾：[段落推进](references/paragraph-rhythm-closure.md)；证明、证据和应用：[解释与证据](references/explanation-evidence-display.md)；图表职责和正文连接：[显示设计](references/display-workflow.md)。
-- 写作选择及完整示例：[四书方法](references/writing-books.md)、[完整组织案例](references/composition-examples.md)、[发表句段](references/english-prose-cases.md)、[图组案例](references/display-article-cases.md)；条件、术语和作者声音：[表达方法](references/authorial-style.md)。
+围绕当前写作问题同时考虑研究是否成立、适用的学术规范、目标读者的任务和实际写作条件。科学判断与证据、对象和范围相称，数学结论核对假设、量词及充分或必要条件。实测、估计、仿真、证明及外推分别说明能够支持什么。相同数据的多种视图不自动成为独立验证。有关因素共同变化时，写清当前能比较什么，以及需要时怎样安排下一次比较。
 
-项目 brief、全文设计和状态沿用现有入口；[Paper Brief](assets/PAPER_BRIEF.md)仅作可选提示。项目保存自身稿件与状态，论文来源及阅读分析保留在来源库。
+明确期刊对当前稿型的要求，结合任务判断同类文章的惯例，并执行作者为本稿采纳的约定。要求发生冲突时，依总论[原则 总3.4](references/学术论文写作.pdf#page=11)先守科学真值和决定性边界，再核期刊明文及禁则，然后处理主句与力度，最后考虑体裁惯例和局部偏好。对具体人群喜欢、反感或认可的判断，需要相应的读者反馈或研究。
+
+本技能指导稿按第一编[禁则 8.1](references/学术论文写作.pdf#page=53)逐句检查中英文，并按[定式 7.3](references/book-guide.md#book-entry)写出材料支持的预期、观察、机制或工况关系。直接写出实际对象、动作和有依据的区别。决定结论的数学前提、量词、误差界、反例、负结果和必要的不确定性按其科学作用保留。
+
+局部实质改写、单图或单表，默认核读一个同刊同型、承担相同任务的完整原段、原图或原表及必要邻文。整稿架构、全套主图重设或重大返修，对关键论证单元和主图组逐项查可回到的同刊同型原件。已读原件可复用。目标刊未定或原件缺失时说明范围与缺口。中英文按任务读相应语言原件，量化统计按具体需要或已采纳要求进行。
+
+日常交出可用改稿，修改理由和过程说明放在稿外。用户要求复盘或方法反复失效时，按[附章操作 附5.1](references/book-guide.md#book-entry)分清作者直接指令、所给材料、执笔者自主判断和实际用过的书中方法，将可复用发现指回原条目。整稿读回、冻结底稿或真实大修时，沿用作者选定的固定底稿，记录现稿相对它的净变化及理由。恢复到底稿的差异随之取消，移动与删除可回查原位。无可比底稿时如实说明，作者明确更换时才换底。具体做法见[作者审阅](references/structural-annotations.md#author-review)与[意见和回复](references/structural-annotations.md#review-response)。
+
+<a id="按问题取用"></a>
+## 按问题选读
+
+- 立意、贡献与全文组织可查[概念构思](references/conceptual-framing.md)和[问题与全文组织](references/question-material-structure.md)。[Brief](assets/PAPER_BRIEF.md)可用于提示材料。
+- 解释、证据和行文可查[解释与证据](references/explanation-evidence-display.md)、[段落与收束](references/paragraph-rhythm-closure.md)和[条件与措辞](references/authorial-style.md)。中文实质表达接[中文表达](../yxj-chinese-expression/SKILL.md)。
+- 图文与原件可查[显示设计](references/display-workflow.md)、[图组案例](references/display-article-cases.md)和[期刊校准](references/venue-calibration.md)。具体制图接[论文图形](../thesis-figure-skill/SKILL.md)，查来源接[yxj-backend](../yxj-backend/SKILL.md)，项目型专题补查接[paper-deep-research](../paper-deep-research/SKILL.md)。
+- 完整范例和进一步比较可查[全篇案例](references/composition-examples.md)、[英文原段](references/english-prose-cases.md)、[四书方法](references/writing-books.md)、[量化比较](references/academic-language-comparison.md)和[语义编码](references/semantic-language-method.md)。
+
+方向和研究本身尚待选择时接[选题孵化](../paper-topic-incubation/SKILL.md)。现有前提到结论之间缺实质推导时，指出具体缺口并接[工程模型推理](../engineering-model-reasoning/SKILL.md)。已有科学依据而欠缺组织或表达时，在本技能中直接完成写作。

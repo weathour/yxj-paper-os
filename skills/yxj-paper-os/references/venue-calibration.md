@@ -1,12 +1,11 @@
 # Venue Requirements and Writing Calibration
 
-Read this only when submission requirements, template migration, or learning from
-exemplars materially affects the current writing or organization decision.
-
-Identify applicable venue requirements when they affect the task, carry them into the
-writing, and check the actual deliverable when preparing submission. Quantitative
-analysis is selected for the current question or adopted project requirements; see
-[the statistics methods](academic-language-comparison.md#delivery-acceptance).
+Use this reference to resolve venue requirements or choose published examples for a
+writing decision. Keep three kinds of evidence distinct. Official guidance sets the
+requirements for the article type and submission stage. Published articles show actual
+practice in the passages inspected. A complete exemplar shows how a particular writing
+or display function can be realized. For quantitative analysis and the optional five-paper
+scheme, use [the statistics methods](academic-language-comparison.md#reference-ranges).
 
 Author voice and Chinese-English realization belong in
 [authorial-style.md](authorial-style.md).
@@ -19,9 +18,7 @@ adds the differences that the actual venue introduces: intended readership, arti
 type, editorial criteria, space and evidence requirements. Calibrate the recognizable
 problem and scholarly increment as well as terminology and format. A journal's scope
 does not show that every invited reviewer knows this method or uses the same reading
-path; use actual feedback when available. Naming a venue does not itself require
-another exemplar search when the existing materials cover the task. Select any
-quantitative cohort for its actual purpose and adopted project requirements.
+path; use actual feedback when available.
 
 Keep venue-specific criteria distinct from general scientific support. A theoretical
 contribution, a system result and an empirical finding may require different grounds
@@ -33,7 +30,7 @@ voice and language identity where suited to the task, then check an actual appli
 requirement only when the present decision needs it.
 
 Read as needed: [requirements](#resolve-applicable-requirements),
-[cohort](#build-the-smallest-useful-cohort), [comparison](#compare-like-with-like),
+[source coverage](#build-the-smallest-useful-cohort), [comparison](#compare-like-with-like),
 and [bounded decisions](#turn-observations-into-bounded-decisions).
 
 ## Resolve applicable requirements
@@ -54,29 +51,32 @@ Use the exemplar workflow below only when a writing or organization decision nee
 
 ## Build the smallest useful cohort
 
-When the user or project explicitly adopts the existing five-paper quantitative scheme,
-use at least five complete articles from the target journal and same article type, with
-comparable language and scientific contribution; reuse an adequate existing cohort and
-record source identities and usable scopes. The [statistics methods](academic-language-comparison.md#reference-ranges)
-retain that scheme’s intervals and missing-reference handling. Other comparisons choose
-a cohort for the question; local prose examples can serve an individual decision without
-a five-paper quantitative analysis.
+- For a local substantive rewrite, a single figure, or a single table, start with one
+  complete passage, figure, or table from the target journal and same article type that
+  serves the same function. Read the adjacent text needed to see that function. For a
+  figure or table, include its full caption and the prose that introduces or interprets it.
+- For whole-paper architecture or restructuring, a redesign of the main figure set, or
+  a major revision, give each key argument unit and main figure group a traceable
+  same-journal, same-article-type match. Reuse one paper for several units when a
+  separately located passage or display actually serves each function.
 
-First check the existing [article cases](question-material-structure.md),
-[evidence and display comparisons](explanation-evidence-display.md), and
-[paragraph examples](paragraph-rhythm-closure.md) for the same communicative task.
-Reuse a suitable case when it resolves the decision.
+When candidates match equally well on journal, article type, and function, favor those
+closest in topic and published in the period relevant to the decision.
 
-Prefer repository-declared or author-supplied papers. Otherwise search only when the
-requested calibration requires it. For argument design, prioritize a comparable article
-type, scientific contribution, intended reader, and communicative job; a relevant paper
-in another venue may be more informative than an unrelated same-journal article. For a
-target journal's conventions, prioritize that journal and article type, then the relevant
-era, topic, and manuscript locus. Explain mismatches that affect the decision. Verify
-source identity from publisher metadata or the article. One paper can inform a local
-choice but does not establish a venue convention.
+Start with author-supplied or repository-declared sources already read, including the
+[article cases](question-material-structure.md), [evidence and display comparisons](explanation-evidence-display.md),
+and [paragraph examples](paragraph-rhythm-closure.md). Verify the source identity and
+version from the article or publisher metadata. Reuse the original when it covers the
+function, and search only for uncovered units. Pure copy corrections need no new search.
+Read originals in the language being revised for wording and sentence-level choices.
 
-For a recurring convention, identify the inspected articles and the relevant passages.
+Record in the existing project entry for exemplars: manuscript location and function →
+source version and page, passage, or figure/table number → organization choice to use.
+If the target journal is undecided or a needed original is unavailable, record the
+uncovered function. A near neighbor can inform the decision when its scientific contribution,
+reader, or communicative job is comparable. State how it differs and keep same-journal
+coverage open. For an observed recurring convention, identify the articles and passages
+that support recurrence.
 
 ## Compare like with like
 
