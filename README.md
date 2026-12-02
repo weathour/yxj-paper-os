@@ -13,8 +13,9 @@ examples, drafting or execution.
 
 The [book guide](skills/yxj-paper-os/references/book-guide.md) directs agents to the
 chapter Markdown. Use the [PDF](skills/yxj-paper-os/references/学术论文写作.pdf) to
-check the printed layout. The book's [seven-task table](skills/yxj-paper-os/references/book/part2.md#task-table)
-lists seven writing tasks and the minimum entries for each. In step 4, the writer builds
+check the printed layout. The book's [eight-task table](skills/yxj-paper-os/references/book/part2.md#task-table)
+lists eight writing tasks, including submission preparation, and the minimum entries for
+each. In step 4, the writer builds
 the manuscript and displays from the design and research materials, presenting supported
 findings and comparisons to readers. Step 5 begins with an independent reading and checks
 the draft against the design and evidence for gaps, unsupported claims and overstatement.

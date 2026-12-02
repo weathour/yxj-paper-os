@@ -98,6 +98,8 @@
 >
 > 先确定图或表要让读者判断的比较，再选择显示方式。正文说出比较及其对问题的意义；图表提供读者核查趋势、分布或数值所需的视图。图注交代对象、数据、条件、单位和必要的比较对象，使单独看到图表的人能够读懂。
 >
+> 主图应服务核心比较、机制解释或适用边界。涉及压力工况时，交代正常量级及压力程度。极端工况挤压正常区时，拆图或分面，按各自尺度呈现。采用非线性坐标时，在轴标或图注中注明所用变换及指标较大还是较小更好。使用配对差值时，在轴标或图注中注明相减次序及差值较大还是较小更好。图文分工见[定式 6.1](part1-06.md#定式-6.1)，数值精度依[操作 4.2](part2-04.md#操作-4.2)选择。
+>
 > 在预定刊载尺寸下检查坐标、图例、文字、线型和标记。仅有均值时先画均值；需要呈现不确定性，就回原始数据或已报告的统计量取得依据。用[判准 6.1](part1-06.md#判准-6.1)核对图文是否支持同一判断。
 
 下面的图将短稿中的两组均值放在同一七分量表上。正文先交代哪一组较高，图让读者查两组位置和数值，图注说明评分对象与材料。
@@ -114,11 +116,11 @@
 
 <a id="操作-4.2"></a>
 
-> **操作 4.2　按区间的任务取整**
+> **操作 4.2　按任务控制数值精度与口径**
 >
 > 先确定表中的区间要给读者什么：若它须包含计算所得的完整区间，选定显示精度后，将下端向下、上端向上取整，并注明规则。区间宽度等派生量要说明由原始端点还是显示端点计算。
 >
-> 如果表只报告近似点估计，应按估计量和读者所需精度选择显示方式；不同任务的取整规则各自判断。
+> 正文和表格按判断需要选择有效位数，日志中的浮点精度留在原始记录或补充材料。不同任务的取整规则各自判断。核对表、表注与邻句所用差值的计算口径和方向。取整不能使阈值判断、差值或比较方向失真。
 
 > **按实际稿面概述　保留置信区间的包含关系**
 >
@@ -145,3 +147,15 @@
 > Some writers use complex words hoping to appear more intelligent. Readers gave the same author a mean intelligence rating of 4.26 for the original passage and 4.80 for the simplified version. Eighty-five Stanford undergraduates each read one version of an excerpt from a sociology dissertation abstract and rated the author's intelligence and the difficulty of understanding the text on seven-point scales. The mean difficulty rating was 5.6 for the original and 4.9 for the simplified version. A Sobel test of mediation by comprehension difficulty did not reach statistical significance. The higher mean rating for the simplified version ran counter to the prediction that rule-based word substitution invariably lowers mean ratings.
 
 英文中的 *rated the author’s intelligence* 指读者对作者智力的评价，与中文相应。“统计显著”的含义也要看它所指的检验。实验三的中介检验未达到统计显著，英文可以写为 *the mediation effect was not statistically significant*。如果写成 *the effect was unimportant*，就变成了对作用大小或重要性的判断。统计显著性、效应大小与实际意义的区别见[定义 2.5](part1-02.md#定义-2.5)。即使两种语言都用了“显著”或 *significant*，也要核对它们所指的对象与含义。
+
+<a id="4.6-核验参考文献"></a>
+
+## 4.6　核验参考文献
+
+<a id="操作-4.4"></a>
+
+> **操作 4.4　参考文献核验与出版态治理**
+>
+> 正式投稿的参考文献默认优先采用经同行评审的已出版版本。逐条到期刊、出版社等权威出版记录查预印本是否已有正式版，核实为同一工作后替换，并复核被引内容。尚未出版、对论证并非必需的文献，删去引用并相应修改原句。确需引用预印本时，明确标注其预印身份。
+>
+> 开源软件及版本宜写入方法叙述，不单独占参考文献位置。期刊明确要求正式软件引用时，按其规定处理。无法联网或依据不够权威时，勿凭记忆填写卷、期、页码、年份和 DOI。无法核实的条目在工作母本标记待核并交作者确认，确认后再列入正式稿。

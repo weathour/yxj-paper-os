@@ -29,6 +29,7 @@ this article. Settle what readers should understand or judge, which evidence sup
 it, and how it advances a principal answer. An existing figure, available dataset or
 separate technical task is not sufficient reason to retain it. A schematic can clarify
 an object or relation without supplying new empirical evidence.
+For main-figure roles and scales, use [Formulation 6.1](book/part1-06.md#定式-6.1).
 
 Define the substantive relations before handing them to figure production: comparison,
 explanation, inference, computation, shared premises, alternatives or reading navigation.

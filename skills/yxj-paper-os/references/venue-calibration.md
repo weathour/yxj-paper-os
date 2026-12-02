@@ -46,6 +46,7 @@ inspect representative current records and trial output for the affected entry t
 and fields, such as article numbers, conference titles, or preprints. Identify necessary
 data corrections separately from configuration changes. Prefer the existing working
 path when it satisfies the requirements; limit changes to the demonstrated mismatch.
+For publication-status checks and software citations, use [Operation 4.4](book/part2-04.md#操作-4.4).
 
 Use the exemplar workflow below only when a writing or organization decision needs it.
 
